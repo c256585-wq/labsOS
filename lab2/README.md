@@ -39,7 +39,8 @@
 
 ## Автоматические тесты
 
-В IntelliJ IDEA откройте `src/test/java/org/example/MatrixLabTest.java` и нажмите **Run** рядом с названием класса. Для запуска из терминала с установленным Maven выполните в папке с `pom.xml` следующую команду.
+В IntelliJ IDEA откройте `src/test/java/org/example/MatrixLabTest.java` и нажмите **Run** рядом с названием класса. 
+А если хотите запустить из терминала (с установленным Maven), выполните в папке с `pom.xml` следующую команду:
 
 ```shell
 mvn test
